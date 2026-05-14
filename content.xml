@@ -1,0 +1,2147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260514165912B9GT6O</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260514165912V9AHHK</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>APRENDO A COMUNICAR: UN PARTE METEOROLÓGICO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>¿Preparado/a para convertirte en un/a auténtico locutor/a de radio?</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>ANDREA GÓMEZ SÁNCHEZ</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Esta es una SdA creada desde la especialidad de Audición y Lenguaje, donde se fomenta el desarrollo de la comunicación y del lenguaje, a partir de actividades donde se trabaja vocabulario, morfosintaxis, expresión oral, comprensión, así como las habilidades metalingüísticas relativas al desarrollo de la lectoescritura. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778768695643</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mp5kyd24-gpuh1zrln</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN Y DESCRIPCIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd24-gpuh1zrln</odePageId>
+      <odeBlockId>block-1778595077230-4or22gt0g</odeBlockId>
+      <blockName>PRESENTACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd24-gpuh1zrln</odePageId>
+          <odeBlockId>block-1778595077230-4or22gt0g</odeBlockId>
+          <odeIdeviceId>idevice-1778595077227-5x19h1xe8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1024px;"><img src="{{context_path}}/content/resources/istockphoto-1665400534-1024x1024.jpg" width="1024" height="683" alt="Imagen de licencia gratuita extraída de Pixabay" title="Imagen sobre un estudio de radio" />
+<figcaption class="figcaption"><span class="title"><em>Imagen extraída de Pixabay</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+<p>En esta Situación de Aprendizaje nos convertiremos en auténticos presentadores del tiempo. Aprenderemos vocabulario sobre el tiempo, jugaremos con las palabras, construiremos frases y trabajaremos nuestra expresión oral hasta crear nuestro propio programa de radio.</p>
+<p>¡Qué comience esta aventura del lenguaje!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778595077227-5x19h1xe8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1024px;\"><img src=\"{{context_path}}/content/resources/istockphoto-1665400534-1024x1024.jpg\" width=\"1024\" height=\"683\" alt=\"Imagen de licencia gratuita extraída de Pixabay\" title=\"Imagen sobre un estudio de radio\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Imagen extraída de Pixabay</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>En esta Situación de Aprendizaje nos convertiremos en auténticos presentadores del tiempo. Aprenderemos vocabulario sobre el tiempo, jugaremos con las palabras, construiremos frases y trabajaremos nuestra expresión oral hasta crear nuestro propio programa de radio.</p>\n<p>¡Qué comience esta aventura del lenguaje!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp5kyd24-gpuh1zrln</odePageId>
+      <odeBlockId>block-1778596031486-o2vopwmp3</odeBlockId>
+      <blockName>DESCRIPCIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd24-gpuh1zrln</odePageId>
+          <odeBlockId>block-1778596031486-o2vopwmp3</odeBlockId>
+          <odeIdeviceId>idevice-1778596031484-awf31evgn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Qué vamos a hacer?</strong></p>
+<p>¡Bienvenidos/as a nuestro programa del tiempo! ☀️🌧️⛅</p>
+<p>Durante esta aventura aprenderemos muchas cosas sobre el tiempo atmosférico mientras jugamos, hablamos y trabajamos juntos.</p>
+<ul>
+<li>Escucharemos partes meteorológicos</li>
+<li>Aprenderemos palabras nuevas</li>
+<li>Jugaremos con las sílabas y los sonidos de las letras</li>
+<li>Construiremos frases y ordenaremos historias.</li>
+</ul>
+<p>Además, utilizaremos juegos, imágenes, audios y actividades digitales para aprender de una forma divertida.</p>
+<p>Al final del proyecto nos convertiremos en auténticos presentadores/as de radio y grabaremos nuestro propio programa del tiempo.</p>
+<p>¿Estáis preparados para salir… ON AIR? 📻</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778596031484-awf31evgn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Qué vamos a hacer?</strong></p>\n<p>¡Bienvenidos/as a nuestro programa del tiempo! ☀️🌧️⛅</p>\n<p>Durante esta aventura aprenderemos muchas cosas sobre el tiempo atmosférico mientras jugamos, hablamos y trabajamos juntos.</p>\n<ul>\n<li>Escucharemos partes meteorológicos</li>\n<li>Aprenderemos palabras nuevas</li>\n<li>Jugaremos con las sílabas y los sonidos de las letras</li>\n<li>Construiremos frases y ordenaremos historias.</li>\n</ul>\n<p>Además, utilizaremos juegos, imágenes, audios y actividades digitales para aprender de una forma divertida.</p>\n<p>Al final del proyecto nos convertiremos en auténticos presentadores/as de radio y grabaremos nuestro propio programa del tiempo.</p>\n<p>¿Estáis preparados para salir… ON AIR? 📻</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp5kyd2h-uys6seboz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡ATENCIÓN! EN INTERNET TAMBIÉN ME CUIDO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡ATENCIÓN! EN INTERNET TAMBIÉN ME CUIDO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡ATENCIÓN! EN INTERNET TAMBIÉN ME CUIDO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd2h-uys6seboz</odePageId>
+      <odeBlockId>block-1778596503192-tpasy4g61</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd2h-uys6seboz</odePageId>
+          <odeBlockId>block-1778596503192-tpasy4g61</odeBlockId>
+          <odeIdeviceId>idevice-1778596503188-vr8isi4yq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de empezar con esta aventura tan apasionante, debemos recordar unas normas muy importantes:</p>
+<figure class="exe-figure position-center" style="width: 800px;"><img src="{{context_path}}/content/resources/INFOGRAFÍA - ANDREA GÓMEZ.jpg" width="800" height="2000" alt="LISTA DE NORMAS SOBRE EL USO DE INTERNET" />
+<figcaption class="figcaption"><span class="title"><em>Normas sobre uso de Internet</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p><img src="{{context_path}}/content/resources/INFOGRAFÍA - ANDREA GÓMEZ (1).pdf" alt="" width="NaN" height="NaN" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778596503188-vr8isi4yq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de empezar con esta aventura tan apasionante, debemos recordar unas normas muy importantes:</p>\n<figure class=\"exe-figure position-center\" style=\"width: 800px;\"><img src=\"{{context_path}}/content/resources/INFOGRAFÍA - ANDREA GÓMEZ.jpg\" width=\"800\" height=\"2000\" alt=\"LISTA DE NORMAS SOBRE EL USO DE INTERNET\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Normas sobre uso de Internet</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p><img src=\"{{context_path}}/content/resources/INFOGRAFÍA - ANDREA GÓMEZ (1).pdf\" alt=\"\" width=\"NaN\" height=\"NaN\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp5kyd2j-d08sfubvo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>FASE 1: COMENZAMOS... ESCUCHAMOS Y APRENDEMOS</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 1: COMENZAMOS... ESCUCHAMOS Y APRENDEMOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 1: COMENZAMOS... ESCUCHAMOS Y APRENDEMOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>FASE 1: COMENZAMOS... ESCUCHAMOS Y APRENDEMOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd2j-d08sfubvo</odePageId>
+      <odeBlockId>block-1778599064666-mp2q821c2</odeBlockId>
+      <blockName>¿Has escuchado alguna vez un parte meteorológico?</blockName>
+      <iconName>video</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd2j-d08sfubvo</odePageId>
+          <odeBlockId>block-1778599064666-mp2q821c2</odeBlockId>
+          <odeIdeviceId>idevice-1778599064664-383snf7eq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Presta muuuucha atención!</p>
+<p>Vamos a escuchar un parte meteorológico, debes estar atento/a a la informaciñon que nos da. Escucha como habla, que palabras utiliza, como cambia el tono de su voz, ... todo es importante si queremos convertirnos en auténticos locutores/as profesionales. </p>
+<p>Enlace:  <a href="https://youtu.be/xJvVxBQyhmI?is=_43l8AXOnFBhAN3c" target="_blank" title="" rel="noopener">EL TIEMPO CON ROBERTO BRASERO</a><span style="font-size: 19.2px;"> del canal de YouTube de eltiempoA3</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778599064664-383snf7eq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Presta muuuucha atención!</p>\n<p>Vamos a escuchar un parte meteorológico, debes estar atento/a a la informaciñon que nos da. Escucha como habla, que palabras utiliza, como cambia el tono de su voz, ... todo es importante si queremos convertirnos en auténticos locutores/as profesionales. </p>\n<p>Enlace:  <a href=\"https://youtu.be/xJvVxBQyhmI?is=_43l8AXOnFBhAN3c\" target=\"_blank\" title=\"\" rel=\"noopener\">EL TIEMPO CON ROBERTO BRASERO</a><span style=\"font-size: 19.2px;\"> del canal de YouTube de eltiempoA3</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778769630276-tzj9e7gob</odePageId>
+  <odeParentPageId>page-mp5kyd2j-d08sfubvo</odeParentPageId>
+  <pageName>ACTIVIDAD 1: RECOGEMOS IDEAS PREVIAS</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 1: RECOGEMOS IDEAS PREVIAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ACTIVIDAD 1: RECOGEMOS IDEAS PREVIAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778769630276-tzj9e7gob</odePageId>
+      <odeBlockId>block-1778601505822-17fgln2oj</odeBlockId>
+      <blockName>RECOGEMOS IDEAS PREVIAS EN MENTIMETER</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769630276-tzj9e7gob</odePageId>
+          <odeBlockId>block-1778601505822-17fgln2oj</odeBlockId>
+          <odeIdeviceId>idevice-1778601505821-iee7ek4ak</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Os ha gustado el vídeo? Ahora vamos a recoger las ideas previas de todos/as.</p>
+<p>Para ello, metete en este enlace: <a href="https://www.mentimeter.com/es-ES" target="_blank" rel="noopener" title="">https://www.mentimeter.com/es-ES</a> y pon el código 4839 0072. </p>
+<p>¡Allá vamos!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778601505821-iee7ek4ak","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Os ha gustado el vídeo? Ahora vamos a recoger las ideas previas de todos/as.</p>\n<p>Para ello, metete en este enlace: <a href=\"https://www.mentimeter.com/es-ES\" target=\"_blank\" rel=\"noopener\" title=\"\">https://www.mentimeter.com/es-ES</a> y pon el código 4839 0072. </p>\n<p>¡Allá vamos!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778769681632-8hfdvkzpx</odePageId>
+  <odeParentPageId>page-mp5kyd2j-d08sfubvo</odeParentPageId>
+  <pageName>ACTIVIDAD 2: CADA IMAGEN CON SU PALABRA</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 2: CADA IMAGEN CON SU PALABRA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ACTIVIDAD 2: CADA IMAGEN CON SU PALABRA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778769681632-8hfdvkzpx</odePageId>
+      <odeBlockId>block-1778601814337-05ss8rj9f</odeBlockId>
+      <blockName>UNIMOS CADA IMAGEN CON SU PALABRA</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769681632-8hfdvkzpx</odePageId>
+          <odeBlockId>block-1778601814337-05ss8rj9f</odeBlockId>
+          <odeIdeviceId>idevice-1778601814335-iw9jx0tor</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Es hora de quedarnos con lo más importante. </p>
+<p>Ahora vamos a hacer esta actividad, donde solo tendrás que unir cada palabra con la imagen que corresponde. </p>
+<p>Aquí la tienes: <a href="https://wordwall.net/es/resource/4772005/cs01p28-el-tiempo-atmosf%C3%A9rico" target="_blank" title="" rel="noopener">VOCABULARIO EL TIEMPO METEOROLÓGICO</a> del Alfredo Gómez en Wordwall. </p>
+<p>¡Tú puedes!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778601814335-iw9jx0tor","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Es hora de quedarnos con lo más importante. </p>\n<p>Ahora vamos a hacer esta actividad, donde solo tendrás que unir cada palabra con la imagen que corresponde. </p>\n<p>Aquí la tienes: <a href=\"https://wordwall.net/es/resource/4772005/cs01p28-el-tiempo-atmosf%C3%A9rico\" target=\"_blank\" title=\"\" rel=\"noopener\">VOCABULARIO EL TIEMPO METEOROLÓGICO</a> del Alfredo Gómez en Wordwall. </p>\n<p>¡Tú puedes!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp5kyd2n-guo7l0kbx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>FASE 2: JUGAMOS CON LAS PALABRAS</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 2: JUGAMOS CON LAS PALABRAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 2: JUGAMOS CON LAS PALABRAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>FASE 2: JUGAMOS CON LAS PALABRAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd2n-guo7l0kbx</odePageId>
+      <odeBlockId>block-1778770094831-g7dk1c4qu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd2n-guo7l0kbx</odePageId>
+          <odeBlockId>block-1778770094831-g7dk1c4qu</odeBlockId>
+          <odeIdeviceId>idevice-1778770094829-8b58mw2np</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Estás preparado para conocer hasta los rincones más escondidos del lenguaje?</p>
+<p>Adelante, comencemos juntos esta aventura. </p>
+<figure class="exe-figure position-center" style="width: 1024px;"><img src="{{context_path}}/content/resources/istockphoto-1338737959-1024x1024.jpg" width="1024" height="683" alt="Niños entrando al colegio" />
+<figcaption class="figcaption"><span class="title"><em>Niños entrando al colegio</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778770094829-8b58mw2np","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Estás preparado para conocer hasta los rincones más escondidos del lenguaje?</p>\n<p>Adelante, comencemos juntos esta aventura. </p>\n<figure class=\"exe-figure position-center\" style=\"width: 1024px;\"><img src=\"{{context_path}}/content/resources/istockphoto-1338737959-1024x1024.jpg\" width=\"1024\" height=\"683\" alt=\"Niños entrando al colegio\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Niños entrando al colegio</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778769851058-achiofcjb</odePageId>
+  <odeParentPageId>page-mp5kyd2n-guo7l0kbx</odeParentPageId>
+  <pageName>ACTIVIDAD 1: CLASIFICAMOS PALABRAS</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 1: CLASIFICAMOS PALABRAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ACTIVIDAD 1: CLASIFICAMOS PALABRAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778769851058-achiofcjb</odePageId>
+      <odeBlockId>block-1778602087206-whje3jhej</odeBlockId>
+      <blockName>CLASIFICAMOS PALABRAS</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769851058-achiofcjb</odePageId>
+          <odeBlockId>block-1778602087206-whje3jhej</odeBlockId>
+          <odeIdeviceId>idevice-1778602087205-u9ycuex2d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Bienvenido/a al aula TIC!</p>
+<p>¿Es la primera vez que estás aquí? Seguro que no, que ya conoces este aula.</p>
+<p>Venga, corre, busca a tus compañeros/as de mesa, hasta el próximo aviso toca trabajar en grupo. </p>
+<p>Vamos a aprender palabras nuevas y las relaciones de significado que tienen entre ellas. </p>
+<p>Para ello, vamos a hacer dos actividades:</p>
+<p>1º ACTIVIDAD: <a href="https://view.genially.com/5f2bf57427c2830db1fe11d4">https://view.genially.com/5f2bf57427c2830db1fe11d4</a> </p>
+<p>2º ACTIVIDAD: <a href="https://www.soyvisual.org/materiales/clasificacion-de-vocabulario-ropa-y-complementos">https://www.soyvisual.org/materiales/clasificacion-de-vocabulario-ropa-y-complementos</a> </p>
+<p>Concentración y ¡a por ello!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778602087205-u9ycuex2d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Bienvenido/a al aula TIC!</p>\n<p>¿Es la primera vez que estás aquí? Seguro que no, que ya conoces este aula.</p>\n<p>Venga, corre, busca a tus compañeros/as de mesa, hasta el próximo aviso toca trabajar en grupo. </p>\n<p>Vamos a aprender palabras nuevas y las relaciones de significado que tienen entre ellas. </p>\n<p>Para ello, vamos a hacer dos actividades:</p>\n<p>1º ACTIVIDAD: <a href=\"https://view.genially.com/5f2bf57427c2830db1fe11d4\">https://view.genially.com/5f2bf57427c2830db1fe11d4</a> </p>\n<p>2º ACTIVIDAD: <a href=\"https://www.soyvisual.org/materiales/clasificacion-de-vocabulario-ropa-y-complementos\">https://www.soyvisual.org/materiales/clasificacion-de-vocabulario-ropa-y-complementos</a> </p>\n<p>Concentración y ¡a por ello!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778769851058-achiofcjb</odePageId>
+      <odeBlockId>block-1778770339976-4i4fc8ubu</odeBlockId>
+      <blockName>ACTIVIDAD 1: APRENDEMOS A RELACIONAR SIGNIFICADOS.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769851058-achiofcjb</odePageId>
+          <odeBlockId>block-1778770339976-4i4fc8ubu</odeBlockId>
+          <odeIdeviceId>idevice-1778770339975-kb9i1m4ca</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://view.genially.com/5f2bf57427c2830db1fe11d4" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778769863008-ii7fc3o9v</odePageId>
+  <odeParentPageId>page-mp5kyd2n-guo7l0kbx</odeParentPageId>
+  <pageName>ACTIVIDAD 2: JUGAMOS CON LAS SÍLABAS</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 2: JUGAMOS CON LAS SÍLABAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ACTIVIDAD 2: JUGAMOS CON LAS SÍLABAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778769863008-ii7fc3o9v</odePageId>
+      <odeBlockId>block-1778602102731-d684d75cw</odeBlockId>
+      <blockName>JUGAMOS CON LAS SÍLABAS</blockName>
+      <iconName>play</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769863008-ii7fc3o9v</odePageId>
+          <odeBlockId>block-1778602102731-d684d75cw</odeBlockId>
+          <odeIdeviceId>idevice-1778602102731-egzsj7tdn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Qué bien lo estáis haciendo! Seguid así.</p>
+<p>Ahora toca jugar con las sílabas. Siii, esos trocitos en los que dividiamos las palabras. Recuerda que utilizábamos las palmadas, de manera que cada sílaba era una.👏</p>
+<p>Para ello debéis realizar en grupo estas actividades:</p>
+<p>ACTIVIDAD 1: <a href="https://youtu.be/NbldNcYRHok?si=t2X85RzZmFW1W3Z0">https://youtu.be/NbldNcYRHok?si=t2X85RzZmFW1W3Z0</a> </p>
+<p>ACTIVIDAD 2:  <a href="https://wordwall.net/es/resource/30888687/segmentaci%C3%B3n-sil%C3%A1bica">https://wordwall.net/es/resource/30888687/segmentaci%C3%B3n-sil%C3%A1bica </a> </p>
+<p>ACTIVIDAD 3: <a href="https://view.genially.com/5eac6cb647bad90d6e961186">https://view.genially.com/5eac6cb647bad90d6e961186</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778602102731-egzsj7tdn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Qué bien lo estáis haciendo! Seguid así.</p>\n<p>Ahora toca jugar con las sílabas. Siii, esos trocitos en los que dividiamos las palabras. Recuerda que utilizábamos las palmadas, de manera que cada sílaba era una.👏</p>\n<p>Para ello debéis realizar en grupo estas actividades:</p>\n<p>ACTIVIDAD 1: <a href=\"https://youtu.be/NbldNcYRHok?si=t2X85RzZmFW1W3Z0\">https://youtu.be/NbldNcYRHok?si=t2X85RzZmFW1W3Z0</a> </p>\n<p>ACTIVIDAD 2:  <a href=\"https://wordwall.net/es/resource/30888687/segmentaci%C3%B3n-sil%C3%A1bica\">https://wordwall.net/es/resource/30888687/segmentaci%C3%B3n-sil%C3%A1bica </a> </p>\n<p>ACTIVIDAD 3: <a href=\"https://view.genially.com/5eac6cb647bad90d6e961186\">https://view.genially.com/5eac6cb647bad90d6e961186</a> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778769875144-n03dy16ds</odePageId>
+  <odeParentPageId>page-mp5kyd2n-guo7l0kbx</odeParentPageId>
+  <pageName>ACTIVIDAD 3: EL SONIDO DE LAS LETRAS</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 3: EL SONIDO DE LAS LETRAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ACTIVIDAD 3: EL SONIDO DE LAS LETRAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778769875144-n03dy16ds</odePageId>
+      <odeBlockId>block-1778602115728-81bdk463r</odeBlockId>
+      <blockName>EL SONIDO DE LAS LETRAS</blockName>
+      <iconName>discuss</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769875144-n03dy16ds</odePageId>
+          <odeBlockId>block-1778602115728-81bdk463r</odeBlockId>
+          <odeIdeviceId>idevice-1778602115727-2r41ywd5c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Sigamos aprendiendo y divirtiéndonos!</p>
+<p>Ahora es el turno de las letras. ¿Os acordáis que cada una tenía un sonido? </p>
+<p>Vamos a ir trabajándolas en grupo a partir del siguiente enlace:</p>
+<p><a href="https://siembraestrellas.blogspot.com/2019/09/trabajamos-conciencia-silabica-empieza.html">https://siembraestrellas.blogspot.com/2019/09/trabajamos-conciencia-silabica-empieza.html</a> </p>
+<p>⚠ <strong>RECUERDA: </strong>Dentro del enlace deberás hacer click sobre la letra que indique  la maestra, y ahí tendrás la actividad a realizar. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778602115727-2r41ywd5c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Sigamos aprendiendo y divirtiéndonos!</p>\n<p>Ahora es el turno de las letras. ¿Os acordáis que cada una tenía un sonido? </p>\n<p>Vamos a ir trabajándolas en grupo a partir del siguiente enlace:</p>\n<p><a href=\"https://siembraestrellas.blogspot.com/2019/09/trabajamos-conciencia-silabica-empieza.html\">https://siembraestrellas.blogspot.com/2019/09/trabajamos-conciencia-silabica-empieza.html</a> </p>\n<p>⚠ <strong>RECUERDA: </strong>Dentro del enlace deberás hacer click sobre la letra que indique  la maestra, y ahí tendrás la actividad a realizar. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778769884972-jpjdc8lrm</odePageId>
+  <odeParentPageId>page-mp5kyd2n-guo7l0kbx</odeParentPageId>
+  <pageName>ACTIVIDAD 4: CONSTRUIMOS FRASES</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 4: CONSTRUIMOS FRASES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ACTIVIDAD 4: CONSTRUIMOS FRASES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778769884972-jpjdc8lrm</odePageId>
+      <odeBlockId>block-1778602128737-g55ef6se5</odeBlockId>
+      <blockName>CONSTRUIMOS FRASES</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769884972-jpjdc8lrm</odePageId>
+          <odeBlockId>block-1778602128737-g55ef6se5</odeBlockId>
+          <odeIdeviceId>idevice-1778602128736-1x9yo90on</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Llegó la hora de trabajar las frases! </p>
+<p>Aquellas que nos ayudan a decir lo que pensamos o sentimos.</p>
+<p>Pero... no de cualquier forma vale. Debemos recordar que para construir frases que suenen bonito, estas tienen que seguir un orden. </p>
+<p>Y justo eso vamos a aprender con esta actividad: </p>
+<p><a href="https://view.genially.com/616c68304f41860da2de7b22">https://view.genially.com/616c68304f41860da2de7b22 </a> </p>
+<p>¡Vamos! ¡Eres un/a experto/a en esto!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778602128736-1x9yo90on","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Llegó la hora de trabajar las frases! </p>\n<p>Aquellas que nos ayudan a decir lo que pensamos o sentimos.</p>\n<p>Pero... no de cualquier forma vale. Debemos recordar que para construir frases que suenen bonito, estas tienen que seguir un orden. </p>\n<p>Y justo eso vamos a aprender con esta actividad: </p>\n<p><a href=\"https://view.genially.com/616c68304f41860da2de7b22\">https://view.genially.com/616c68304f41860da2de7b22 </a> </p>\n<p>¡Vamos! ¡Eres un/a experto/a en esto!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778769893358-j60jtwr40</odePageId>
+  <odeParentPageId>page-mp5kyd2n-guo7l0kbx</odeParentPageId>
+  <pageName>ACTIVIDAD 5: ORDENAMOS SECUENCIAS</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 5: ORDENAMOS SECUENCIAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ACTIVIDAD 5: ORDENAMOS SECUENCIAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778769893358-j60jtwr40</odePageId>
+      <odeBlockId>block-1778602141678-8cht6tejk</odeBlockId>
+      <blockName>ORDENAMOS Y NARRAMOS SECUENCIAS</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769893358-j60jtwr40</odePageId>
+          <odeBlockId>block-1778602141678-8cht6tejk</odeBlockId>
+          <odeIdeviceId>idevice-1778602141677-a1yfkql9q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Es hora de contar historias.</p>
+<p>Para ello, abre este enlace: <a href="https://wordwall.net/es/resource/86030370/secuencias-temporales">https://wordwall.net/es/resource/86030370/secuencias-temporales</a> </p>
+<p>Ordena las viñetas y narra la historia cuando sea tu turno. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778602141677-a1yfkql9q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Es hora de contar historias.</p>\n<p>Para ello, abre este enlace: <a href=\"https://wordwall.net/es/resource/86030370/secuencias-temporales\">https://wordwall.net/es/resource/86030370/secuencias-temporales</a> </p>\n<p>Ordena las viñetas y narra la historia cuando sea tu turno. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778769907846-427atwyp5</odePageId>
+  <odeParentPageId>page-mp5kyd2n-guo7l0kbx</odeParentPageId>
+  <pageName>ACTIVIDAD 6: INTERPRETAMOS LOS TEXTOS</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 6: INTERPRETAMOS LOS TEXTOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ACTIVIDAD 6: INTERPRETAMOS LOS TEXTOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778769907846-427atwyp5</odePageId>
+      <odeBlockId>block-1778602154555-doq16lgm0</odeBlockId>
+      <blockName>INTERPRETAMOS LOS TEXTOS</blockName>
+      <iconName>perform</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778769907846-427atwyp5</odePageId>
+          <odeBlockId>block-1778602154555-doq16lgm0</odeBlockId>
+          <odeIdeviceId>idevice-1778602154554-5tkwoho0r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Y si hacemos un teatro?</p>
+<p>Ahora, no pierdas de vista las historias anteriores porque vamos a interpretarla como si fuésemos diferentes personajes.</p>
+<p>Aquí te dejo esta ruleta: <a href="https://wordwall.net/es/resource/2775421/ruleta-de-personajes">https://wordwall.net/es/resource/2775421/ruleta-de-personajes</a> </p>
+<p>Gírala e interpreta el texto como lo haría el personaje que te toque. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778602154554-5tkwoho0r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Y si hacemos un teatro?</p>\n<p>Ahora, no pierdas de vista las historias anteriores porque vamos a interpretarla como si fuésemos diferentes personajes.</p>\n<p>Aquí te dejo esta ruleta: <a href=\"https://wordwall.net/es/resource/2775421/ruleta-de-personajes\">https://wordwall.net/es/resource/2775421/ruleta-de-personajes</a> </p>\n<p>Gírala e interpreta el texto como lo haría el personaje que te toque. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp5kyd2w-4bhjh739a</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>FASE 3: NUESTRO PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 3: NUESTRO PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 3: NUESTRO PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>FASE 3: NUESTRO PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd2w-4bhjh739a</odePageId>
+      <odeBlockId>block-1778596933405-jbb1h0w2o</odeBlockId>
+      <blockName></blockName>
+      <iconName>sport</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd2w-4bhjh739a</odePageId>
+          <odeBlockId>block-1778596933405-jbb1h0w2o</odeBlockId>
+          <odeIdeviceId>idevice-1778596933402-3kkh5tq01</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Después de aprender muchas cosas sobre el tiempo y jugar con las palabras, nos convertiremos en auténticos presentadores y presentadoras de radio 📻✨</p>
+<p>En equipos, elaboraremos nuestro propio programa meteorológico utilizando diferentes herramientas digitales. Para ello, primero buscaremos información sobre el tiempo atmosférico y prepararemos un pequeño guion con ayuda de imágenes, palabras y frases sencillas, que haremos en Canva.</p>
+<p>Para finalizar, con ayuda de la maestra, grabaremos con nuestras propias voces el programa de radio que hemos creado dando la previsión del tiempo, en Audacity🎙</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778596933402-3kkh5tq01","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Después de aprender muchas cosas sobre el tiempo y jugar con las palabras, nos convertiremos en auténticos presentadores y presentadoras de radio 📻✨</p>\n<p>En equipos, elaboraremos nuestro propio programa meteorológico utilizando diferentes herramientas digitales. Para ello, primero buscaremos información sobre el tiempo atmosférico y prepararemos un pequeño guion con ayuda de imágenes, palabras y frases sencillas, que haremos en Canva.</p>\n<p>Para finalizar, con ayuda de la maestra, grabaremos con nuestras propias voces el programa de radio que hemos creado dando la previsión del tiempo, en Audacity🎙</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778770546461-ooboue40g</odePageId>
+  <odeParentPageId>page-mp5kyd2w-4bhjh739a</odeParentPageId>
+  <pageName>ACTIVIDAD 1: BUSCAMOS INFORMACIÓN SOBRE EL TIEMPO</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 1: BUSCAMOS INFORMACIÓN SOBRE EL TIEMPO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778770546461-ooboue40g</odePageId>
+      <odeBlockId>block-1778603301723-76dkfrnf6</odeBlockId>
+      <blockName>BUSCAMOS INFORMACIÓN SOBRE EL TIEMPO</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778770546461-ooboue40g</odePageId>
+          <odeBlockId>block-1778603301723-76dkfrnf6</odeBlockId>
+          <odeIdeviceId>idevice-1778603301722-9hlxblxj4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para poder hablar sobre algo en la radio, primero debemos informarnos bien del tema.</p>
+<p>Para ello, vamos a buscar en este enlace: <a href="https://www.aemet.es/es/portada">https://www.aemet.es/es/portada</a> , la previsión del tiempo para esta semana. </p>
+<p>Recuerda que una vez que accedas al enlace debes buscar el pueblo en el que nos encontramos, solo así conseguiremos ver qué tiempo hará en nuestra localidad. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778603301722-9hlxblxj4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para poder hablar sobre algo en la radio, primero debemos informarnos bien del tema.</p>\n<p>Para ello, vamos a buscar en este enlace: <a href=\"https://www.aemet.es/es/portada\">https://www.aemet.es/es/portada</a> , la previsión del tiempo para esta semana. </p>\n<p>Recuerda que una vez que accedas al enlace debes buscar el pueblo en el que nos encontramos, solo así conseguiremos ver qué tiempo hará en nuestra localidad. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778770585756-vernqvwzm</odePageId>
+  <odeParentPageId>page-mp5kyd2w-4bhjh739a</odeParentPageId>
+  <pageName>ACTIVIDAD 2: ESCRIBIMOS NUESTRO GUION</pageName>
+  <odeNavStructureOrder>18</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 2: ESCRIBIMOS NUESTRO GUION</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778770585756-vernqvwzm</odePageId>
+      <odeBlockId>block-1778603423457-swdq4y4be</odeBlockId>
+      <blockName>ESCRIBIMOS EL GUION</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778770585756-vernqvwzm</odePageId>
+          <odeBlockId>block-1778603423457-swdq4y4be</odeBlockId>
+          <odeIdeviceId>idevice-1778603423455-9gmil19u1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Llego el momento más creativo!</p>
+<p>Ahora vamos a elaborar el guion que llevaremos a la radio.</p>
+<p>Pero... ¿sabes cómo se escriben los guiones de radio? </p>
+<p>¿No? ¿Tienes dudas? Aquí te dejo un enlace : <a href="https://www.youtube.com/watch?v=JF-0mCycTMA">https://www.youtube.com/watch?v=JF-0mCycTMA</a> , que te va a hacer experto/a en el tema. </p>
+<p>Cuando termines, recuerda hacer tu propio guion en Canva.</p>
+<p>Esta seguro que la conoces, siempre estamos usándola en clase para todo. 😉</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778603423455-9gmil19u1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Llego el momento más creativo!</p>\n<p>Ahora vamos a elaborar el guion que llevaremos a la radio.</p>\n<p>Pero... ¿sabes cómo se escriben los guiones de radio? </p>\n<p>¿No? ¿Tienes dudas? Aquí te dejo un enlace : <a href=\"https://www.youtube.com/watch?v=JF-0mCycTMA\">https://www.youtube.com/watch?v=JF-0mCycTMA</a> , que te va a hacer experto/a en el tema. </p>\n<p>Cuando termines, recuerda hacer tu propio guion en Canva.</p>\n<p>Esta seguro que la conoces, siempre estamos usándola en clase para todo. 😉</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778770620429-hezx6oys8</odePageId>
+  <odeParentPageId>page-mp5kyd2w-4bhjh739a</odeParentPageId>
+  <pageName>ACTIVIDAD 3: GRABAMOS EL PROGRAMA DE RADIO</pageName>
+  <odeNavStructureOrder>19</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDAD 3: GRABAMOS EL PROGRAMA DE RADIO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778770620429-hezx6oys8</odePageId>
+      <odeBlockId>block-1778603646625-gyvtidy3k</odeBlockId>
+      <blockName>1,2,3... GRABAMOS</blockName>
+      <iconName>music</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778770620429-hezx6oys8</odePageId>
+          <odeBlockId>block-1778603646625-gyvtidy3k</odeBlockId>
+          <odeIdeviceId>idevice-1778603646624-tdf9buzsl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Este es el final!</p>
+<p>Lo has hecho genial.</p>
+<p>Ahora iremos al aula de la radio, y con ayuda de la seño grabaremos nuestro peculiar parte meteorológico en una aplicación que se llama <a href="https://www.audacityteam.org/" target="_blank" rel="noopener" title="">Audacity</a>.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778603646624-tdf9buzsl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Este es el final!</p>\n<p>Lo has hecho genial.</p>\n<p>Ahora iremos al aula de la radio, y con ayuda de la seño grabaremos nuestro peculiar parte meteorológico en una aplicación que se llama <a href=\"https://www.audacityteam.org/\" target=\"_blank\" rel=\"noopener\" title=\"\">Audacity</a>.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp5kyd30-jd13fypup</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>RECOPILACIÓN DE ACTIVIDADES</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECOPILACIÓN DE ACTIVIDADES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECOPILACIÓN DE ACTIVIDADES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd30-jd13fypup</odePageId>
+      <odeBlockId>block-1778597594059-ksvyvlfsx</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd30-jd13fypup</odePageId>
+          <odeBlockId>block-1778597594059-ksvyvlfsx</odeBlockId>
+          <odeIdeviceId>idevice-1778597594056-6noo029ga</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En cada bloque encontrarás las actividades que deberás hacer, pero por si andas un poco perdido/a, aquí te dejo una recopilación de todas ellas. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778597594056-6noo029ga","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En cada bloque encontrarás las actividades que deberás hacer, pero por si andas un poco perdido/a, aquí te dejo una recopilación de todas ellas. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp5kyd30-jd13fypup</odePageId>
+      <odeBlockId>block-1778598454287-y59x98o6g</odeBlockId>
+      <blockName>SECUENCIACIÓN DE LAS ACTIVIDADES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd30-jd13fypup</odePageId>
+          <odeBlockId>block-1778598454287-y59x98o6g</odeBlockId>
+          <odeIdeviceId>idevice-1778598454285-gt7gkm3eo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Colorful and White Modern Timeline Presentation.jpg" width="1366" height="768" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778598454285-gt7gkm3eo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Colorful and White Modern Timeline Presentation.jpg\" width=\"1366\" height=\"768\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp5kyd30-jd13fypup</odePageId>
+      <odeBlockId>block-1778598043427-rk0e455hj</odeBlockId>
+      <blockName>RECOPILACIÓN DE ENLACES A LAS ACTIVIDADES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd30-jd13fypup</odePageId>
+          <odeBlockId>block-1778598043427-rk0e455hj</odeBlockId>
+          <odeIdeviceId>idevice-1778598043426-wcs5ayi0v</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/andreagomezsanchez4/aprender-a-comunicar-del-sonido-al-discurso-vsamyuii9btjg1tz" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp5kyd34-ijxupv2p7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ES HORA DE PONERNOS NOTA (EVALUACIÓN)</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ES HORA DE PONERNOS NOTA (EVALUACIÓN)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ES HORA DE PONERNOS NOTA (EVALUACIÓN)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ES HORA DE PONERNOS NOTA (EVALUACIÓN)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd34-ijxupv2p7</odePageId>
+      <odeBlockId>block-1778603952059-9ac6nvzii</odeBlockId>
+      <blockName>¿CÓMO LO HEMOS HECHO?</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd34-ijxupv2p7</odePageId>
+          <odeBlockId>block-1778603952059-9ac6nvzii</odeBlockId>
+          <odeIdeviceId>idevice-1778603952058-6kn2rd77y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Escucha tu grabación en la radio, ¿qué te ha parecido? ¿estás sorprendido/a?</p>
+<p>Lo has hecho muy bien, pero ahora toca pensar sobre qué cosas hemos hecho bien y cuáles podemos hacer mejor aún.</p>
+<p>Para ello, te dejo esta diana : <a href="https://view.genially.com/6a01e89959233a63045b98cc">https://view.genially.com/6a01e89959233a63045b98cc</a> , en ella deberás mover las estrellitas en función de cómo creas que lo has hecho.</p>
+<p>Enhorabuena, eres un/a fenómeno/a de la locución 🏆</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778603952058-6kn2rd77y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Escucha tu grabación en la radio, ¿qué te ha parecido? ¿estás sorprendido/a?</p>\n<p>Lo has hecho muy bien, pero ahora toca pensar sobre qué cosas hemos hecho bien y cuáles podemos hacer mejor aún.</p>\n<p>Para ello, te dejo esta diana : <a href=\"https://view.genially.com/6a01e89959233a63045b98cc\">https://view.genially.com/6a01e89959233a63045b98cc</a> , en ella deberás mover las estrellitas en función de cómo creas que lo has hecho.</p>\n<p>Enhorabuena, eres un/a fenómeno/a de la locución 🏆</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp5kyd35-buim6rsxf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd35-buim6rsxf</odePageId>
+      <odeBlockId>block-1778598756737-pck013xdr</odeBlockId>
+      <blockName>CONCRECIÓN CURRICULAR</blockName>
+      <iconName>objetives</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd35-buim6rsxf</odePageId>
+          <odeBlockId>block-1778598756737-pck013xdr</odeBlockId>
+          <odeIdeviceId>idevice-1778598756733-fbditb0sb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el enlace encontraréis la concreción curricular de cada una de las actividades propuestas en esta SdA. </p>
+<p>No solo están vinculadas al área de Lengua Castellana y Literatura, sino que también responde a los objetivos planteados en el Programa Específico sobre el área de Comunicación y Lenguaje, basados en la estimulación del lenguaje, la comunicación y la lectoescritura. </p>
+<p>Enlace: <a href="https://docs.google.com/document/d/1CP3odgUnXQX7eHcmDErtI3UkiV7wO7HxkkHQSEGZ-_4/edit?usp=sharing">https://docs.google.com/document/d/1CP3odgUnXQX7eHcmDErtI3UkiV7wO7HxkkHQSEGZ-_4/edit?usp=sharing</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778598756733-fbditb0sb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el enlace encontraréis la concreción curricular de cada una de las actividades propuestas en esta SdA. </p>\n<p>No solo están vinculadas al área de Lengua Castellana y Literatura, sino que también responde a los objetivos planteados en el Programa Específico sobre el área de Comunicación y Lenguaje, basados en la estimulación del lenguaje, la comunicación y la lectoescritura. </p>\n<p>Enlace: <a href=\"https://docs.google.com/document/d/1CP3odgUnXQX7eHcmDErtI3UkiV7wO7HxkkHQSEGZ-_4/edit?usp=sharing\">https://docs.google.com/document/d/1CP3odgUnXQX7eHcmDErtI3UkiV7wO7HxkkHQSEGZ-_4/edit?usp=sharing</a> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp5kyd35-buim6rsxf</odePageId>
+      <odeBlockId>block-1778598157887-hknngzqfp</odeBlockId>
+      <blockName>¡COMPARTIR ES VIVIR!</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd35-buim6rsxf</odePageId>
+          <odeBlockId>block-1778598157887-hknngzqfp</odeBlockId>
+          <odeIdeviceId>idevice-1778598157887-4r7pwecef</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí encontraréis aquellas herramientas digitales que me ayudan en mi día a día, tanto a trabajar ciertos contenidos de la comunicación y el lenguaje, como a registrar el seguimiento de mi alumnado, como a gestionar el aula, entre otros.</p>
+<p>Enlace: <a href="https://www.symbaloo.com/shared/AAAAA_IqpUYAA41_W3PHQw==">https://www.symbaloo.com/shared/AAAAA_IqpUYAA41_W3PHQw==</a> </p>
+<p>¡Espero que os sea de gran ayuda!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778598157887-4r7pwecef","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí encontraréis aquellas herramientas digitales que me ayudan en mi día a día, tanto a trabajar ciertos contenidos de la comunicación y el lenguaje, como a registrar el seguimiento de mi alumnado, como a gestionar el aula, entre otros.</p>\n<p>Enlace: <a href=\"https://www.symbaloo.com/shared/AAAAA_IqpUYAA41_W3PHQw==\">https://www.symbaloo.com/shared/AAAAA_IqpUYAA41_W3PHQw==</a> </p>\n<p>¡Espero que os sea de gran ayuda!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp5kyd35-buim6rsxf</odePageId>
+      <odeBlockId>block-1778603833451-8im2v7hap</odeBlockId>
+      <blockName>SOBRE LA EVALUACIÓN</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd35-buim6rsxf</odePageId>
+          <odeBlockId>block-1778603833451-8im2v7hap</odeBlockId>
+          <odeIdeviceId>idevice-1778603833450-5jsz623lz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Como docentes, realizaremos la evaluación de esta SdA a partir de la observación directa y del análisis de las tareas realizadas. </p>
+<p>Para ello utilizaremos estos instrumentos de evaluación: <a href="https://canva.link/bzhry7pcskry2u8">https://canva.link/bzhry7pcskry2u8</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778603833450-5jsz623lz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Como docentes, realizaremos la evaluación de esta SdA a partir de la observación directa y del análisis de las tareas realizadas. </p>\n<p>Para ello utilizaremos estos instrumentos de evaluación: <a href=\"https://canva.link/bzhry7pcskry2u8\">https://canva.link/bzhry7pcskry2u8</a> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp5kyd39-90q48xk2i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp5kyd39-90q48xk2i</odePageId>
+      <odeBlockId>block-1778604333607-vd344uptz</odeBlockId>
+      <blockName>CRÉDITOS</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp5kyd39-90q48xk2i</odePageId>
+          <odeBlockId>block-1778604333607-vd344uptz</odeBlockId>
+          <odeIdeviceId>idevice-1778604333605-r1nwl33yr</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">APRENDO A COMUNICAR: UN PARTE METEOROLÓGICO</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Esta es una SdA creada desde la especialidad de Audición y Lenguaje, donde se fomenta el desarrollo de la comunicación y del lenguaje, a partir de actividades donde se trabaja vocabulario, morfosintaxis, expresión oral, comprensión, así como las habilidades metalingüísticas relativas al desarrollo de la lectoescritura. </span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">ANDREA GÓMEZ SÁNCHEZ</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
